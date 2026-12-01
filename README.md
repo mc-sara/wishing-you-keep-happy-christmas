@@ -18,6 +18,8 @@
 
 GitHub 的文件预览不会播放这段 3D 互动。请下载 HTML，在本地打开。
 
+**手机：** 请下载这个 HTML，用浏览器打开（GitHub 的文件预览看不到 3D 效果）。竖屏时，贺卡翻开之后，完整的两页展开会留在屏幕上，整封信也能看见（Dear, / Wishing you keep happy. / Love, Sara.）。打开时两侧装饰会隐藏。点按翻开和上传照片仍然可用。桌面布局保持原样。
+
 ## 内文
 
 ```
@@ -85,6 +87,8 @@ This is an interactive 3D Christmas kirigami greeting card, delivered as a singl
 5. After it opens, click a cutout or a floating photo to upload your own picture. The picture is stored in that browser's localStorage.
 
 GitHub's file preview will not play the 3D interaction. Download the HTML and open the file locally.
+
+**On a phone:** Download the HTML and open it in a browser (GitHub's file preview will not show the 3D effect). In portrait, after the card opens, the full two-page spread stays on screen, including the complete letter: Dear, / Wishing you keep happy. / Love, Sara. Side decorations hide while it is open. Tap to open and photo upload still work. The desktop layout is unchanged.
 
 ## Inside message
 
